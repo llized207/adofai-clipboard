@@ -2,7 +2,7 @@
   "Releases": [
     {
       "Id": "ClipboardHistory",
-      "Version": "3.2.0",
+      "Version": "3.2.1",
       "DownloadUrl": "https://raw.githubusercontent.com/llized207/adofai-clipboard/main/Clipboard.zip"
     }
   ]
